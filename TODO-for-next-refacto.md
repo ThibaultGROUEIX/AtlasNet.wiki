@@ -7,3 +7,4 @@
 - add netvision results
 - rewrite main script object oriented like 3D-CODED
 - check that everything works in latest pytorch version
+- Add more layer by default and flag for the number of layers
