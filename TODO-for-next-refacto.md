@@ -8,3 +8,4 @@
 - rewrite main script object oriented like 3D-CODED
 - check that everything works in latest pytorch version
 - Add more layer by default and flag for the number of layers
+- add latent vector as a bias for memory and time speed-up
