@@ -10,3 +10,4 @@
 - Add more layer by default and flag for the number of layers
 - add latent vector as a bias for memory and time speed-up
 - Add a flag to generate a mesh directly
+- Add a python setup install ( that update the submodule, and install the right packages)
