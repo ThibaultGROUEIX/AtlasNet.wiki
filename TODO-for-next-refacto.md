@@ -11,3 +11,4 @@
 - add latent vector as a bias for memory and time speed-up
 - Add a flag to generate a mesh directly
 - Add a python setup install ( that update the submodule, and install the right packages)
+- Make sure GPU are used at 100%
