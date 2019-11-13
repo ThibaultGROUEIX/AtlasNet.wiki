@@ -12,3 +12,5 @@
 - Add a flag to generate a mesh directly
 - Add a python setup install ( that update the submodule, and install the right packages)
 - Make sure GPU are used at 100%
+- Add f-score in Chamfer + report f-score
+- Get rid of shapenet_v2 data and use v1!
