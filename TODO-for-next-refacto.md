@@ -15,3 +15,4 @@
 - Get rid of shapenet_v2 data and use v1!
 - fix path no more sys.path.append
 - shapenet 55
+- Make minimal dependencies
